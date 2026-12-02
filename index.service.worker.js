@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796195287|232493031';
+const CACHE_VERSION = '1796227808|12656238';
 /** @type {string} */
 const CACHE_PREFIX = 'Obsidiana: Forja-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
