@@ -41,6 +41,11 @@ mods son de quien los hace.
 Hecho con [Godot Engine](https://godotengine.org) (licencia MIT). Las fuentes Alegreya son de Huerta Tipográfica (SIL Open
 Font License 1.1). Los avisos completos de licencias de terceros están en `licencias/`.
 
+**Uso de inteligencia artificial.** Las imágenes del juego (la portada, las láminas de carga, los retratos de los pueblos
+y las miniaturas del panel) se generaron con IA (Stable Diffusion XL) y se revisaron a mano. Son interpretaciones y
+pueden tener imprecisiones históricas; si ves una, avísanos con la plantilla de corrección. La música y los efectos
+de sonido se sintetizan en el propio juego.
+
 ---
 
 # Obsidiana: Forge of Peoples (English)
@@ -64,3 +69,8 @@ motion.
 - **Mods:** add peoples, outfits or music by pasting a mod's text into Community → Mods. The guide is in Spanish
   ([MODS.md](MODS.md)).
 - **Contributing:** proposals to fix history or add a people are welcome, always with sources.
+
+**Use of artificial intelligence.** The game's images (the cover, the loading illustrations, the portraits of the peoples and
+the panel thumbnails) were generated with AI (Stable Diffusion XL) and reviewed by hand. They are interpretations and may
+contain historical inaccuracies; if you spot one, please report it with the correction template. Music and sound effects
+are synthesized by the game itself.
